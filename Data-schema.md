@@ -1,4 +1,4 @@
-Here's the preliminary data schema:
+Here's the preliminary idea of the data schema:
 
 ![Data model](http://yuml.me/8030746a)
 _Done by [yuml.me](http://yuml.me/)_
