@@ -8,22 +8,6 @@ This sort of diary isn't required by the course at all, but it's just something 
 
 ---------------------------------
 
-#### 16.5.2016
-
-Oh well, the project just ended and there's been quite a while since I wrote this diary. I'll just write my thoughts very briefly for now.
-
-Overall I feel that while the app seems fairly simple (well I don't know, it's hard to judge it for myself, but at least looking at it on Heroku it doesn't seem very big really), it certainly wasn't simple to do. There were quite a lot of things that made me really think about and look up what's happening behind the scenes on Rails. While I had a lot of problems with various things, I don't feel bad about those (apart from maybe at times spending some debugging on some rather small things that should've been obvious - but that's easy to say now of course) as I feel I really learned a lot. Not just about how Rails works (and somewhat AngularJS too), but also about programming in general - debugging, understanding what's sensible to do and what's not (under the circumstances) and just general practices how to work independently. 
-
-One thing I do sort of regret is tackling the localization right from the start. It's really a thing that I feel slowed me down a bit. I think it's pretty cool that the app works in two languages (almost everything has translations), but it'd probably have been a lot easier to just do it at the end. In the way I did, it was more like this small thing that felt a bit like chore to do but that you just sort of had to do (since I had already started it).
-
-One thing I also learned during the project was just to tackle things head on instead of trying to read everything about them right at start. At the beginning I spent a lot of time reading (as I said in those earlier entries), but later on I started to just do things and read up on things as they came. Reading at first isn't really that bad either, at least in the context of a student who doesn't need to feel bad about anyone paying to him for the hours, but doing things more directly and reading up about things is as they come up just feels more efficient and also more motivational. There is a balance there too obviously - you wanna know at least the basics of the thing you are starting to do.
-
-One more thing I'll mention. Next time I probably won't use Angular with Rails unless I do the frontend side with it completely (honestly that tempts me a little). The simple stuff that is on the app at the moment works very nicely (listing resources and having dynamic search functionality for them), but anything more complex seems to mess rather easily with the turbolinks of Rails.. or at least the $location service did that. It's not really a surprise either, Angular is more of a full blown MVC (or MVW as they say) client side framework, so it's no surprise it might not mix that nicely with Rails. Something like React might be better - I haven't actually used it though so I might be ignorant, but I have read about it. I'll at least give that a shot at some point too. It's of course not impossible at all either that all my problems with Angular on this project would've had some fairly simple solution - maybe - but I did try various stuff and I did read about it quite a bit too. To be clear though, I'm not judging Angular as bad or anything, it just didn't work that nicely for the purposes of this project and probably not to other similar projects (apart from the simple stuff in which it's fantastic).
-
-Anyway, enjoyed the project a lot. I might write more at some point. I have written some notes on some problems I faced earlier but didn't have time or just didn't bother to write them to publishable form, so I might do that at some point.
-
----------------------------------
-
 #### 25.3.2016
 
 Hello.
@@ -53,3 +37,19 @@ Code wise, I wrote some tests with RSpec and took into use the Coveralls tool to
 Other than that, things were pretty alright. I do have a small feeling like I've used way too much time compared to the amount of work I've managed to do, but then again, I have spent a lot of time reading about various things related to the project and Rails in general, and that takes time. This is a university project after all, not something anyone pays me for, so I try to learn as much as possible about the things I do at the same time. In general, I also think that programming has this tendency that when you look at the work you've done, it often looks really simple and fast to do, but in reality there tends to be all these small things that sometimes can take a surprising amount of time.
 
 I've really enjoyed the project so far. Next up I'll do the functionality for users to be able to register and login, and restrict things like adding a new municipality so that only admins can do it.
+
+---------------------------------
+
+#### 16.5.2016
+
+Oh well, the project just ended and there's been quite a while since I wrote this diary. I'll just write my thoughts very briefly for now.
+
+Overall I feel that while the app seems fairly simple (well I don't know, it's hard to judge it for myself, but at least looking at it on Heroku it doesn't seem very big really), it certainly wasn't simple to do. There were quite a lot of things that made me really think about and look up what's happening behind the scenes on Rails. While I had a lot of problems with various things, I don't feel bad about those (apart from maybe at times spending some debugging on some rather small things that should've been obvious - but that's easy to say now of course) as I feel I really learned a lot. Not just about how Rails works (and somewhat AngularJS too), but also about programming in general - debugging, understanding what's sensible to do and what's not (under the circumstances) and just general practices how to work independently. 
+
+One thing I do sort of regret is tackling the localization right from the start. It's really a thing that I feel slowed me down a bit. I think it's pretty cool that the app works in two languages (almost everything has translations), but it'd probably have been a lot easier to just do it at the end. In the way I did, it was more like this small thing that felt a bit like chore to do but that you just sort of had to do (since I had already started it).
+
+One thing I also learned during the project was just to tackle things head on instead of trying to read everything about them right at start. At the beginning I spent a lot of time reading (as I said in those earlier entries), but later on I started to just do things and read up on things as they came. Reading at first isn't really that bad either, at least in the context of a student who doesn't need to feel bad about anyone paying to him for the hours, but doing things more directly and reading up about things is as they come up just feels more efficient and also more motivational. There is a balance there too obviously - you wanna know at least the basics of the thing you are starting to do.
+
+One more thing I'll mention. Next time I probably won't use Angular with Rails unless I do the frontend side with it completely (honestly that tempts me a little). The simple stuff that is on the app at the moment works very nicely (listing resources and having dynamic search functionality for them), but anything more complex seems to mess rather easily with the turbolinks of Rails.. or at least the $location service did that. It's not really a surprise either, Angular is more of a full blown MVC (or MVW as they say) client side framework, so it's no surprise it might not mix that nicely with Rails. Something like React might be better - I haven't actually used it though so I might be ignorant, but I have read about it. I'll at least give that a shot at some point too. It's of course not impossible at all either that all my problems with Angular on this project would've had some fairly simple solution - maybe - but I did try various stuff and I did read about it quite a bit too. To be clear though, I'm not judging Angular as bad or anything, it just didn't work that nicely for the purposes of this project and probably not to other similar projects (apart from the simple stuff in which it's fantastic).
+
+Anyway, enjoyed the project a lot. I might write more at some point. I have written some notes on some problems I faced earlier but didn't have time or just didn't bother to write them to publishable form, so I might do that at some point.
