@@ -1,1 +1,4 @@
-Any information on testing of the app will come here
+Almost everything worth (in my opinion, which might be ignorant as I'm still very new to Rails) testing is tested. That is, any validations, any class or object methods and such. Integration tests are there for most features, testing various permission restrictions, logging in and out, registering and some navigational stuff, including switching languages at some pages.
+
+What's not tested:
+- Javascript functions, no unit tests or integration tests for those unfortunately. Had some challenges to get them working (tried a few ways) and then decided to scrap it for now. They were tested manually quite extensively.
