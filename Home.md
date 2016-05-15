@@ -4,4 +4,4 @@ Through this app you can find the latest info (not so much latest info for now, 
 
 Users can register and rate and comment on different attractions. 
 
-Access the various pages from the navigation bar on the top. When rating a place, you must give it a score between 1 to 5. Leaving a comment is optional.
+Access the various pages from the navigation bar on the top. When rating a place (can be done on the place's page), you must give it a score between 1 to 5. Leaving a comment is optional.
