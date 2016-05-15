@@ -1,6 +1,6 @@
 *Note that dates are in dd/mm/yyyy format*
 
-Total hours: 24
+Total hours: 99.5 hours
 
 ------------------------------
 
